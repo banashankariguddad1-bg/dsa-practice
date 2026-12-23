@@ -6,21 +6,23 @@ int main(){
     scanf("%d",&marks);
      
     switch (marks/10){
-        case 1: //90-99
+        case 10: //100
+        case 9: //90-99
         printf("Grade: A\n");
         break;
-        case 2: //80-89
+
+        case 8: //80-89
         printf("Grade: B\n");
         break;
-        case 3: //70-79
+
+        case 7: //70-79
+        case 6: //60-69
         printf("Grade: C\n");
         break;
-        case 4: //60-69
+        
+        default: //0-59
         printf("Grade: D\n");
         break;
-        
-        if (marks<60) //less than 60
-        printf("Grade: F\n");
-        break;
     }
-    return 0;}
+    return 0;
+}
