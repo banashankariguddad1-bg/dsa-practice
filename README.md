@@ -12,3 +12,9 @@ A collection of my 1st-semester C programming and problem solving files.
 gcc filename.c -o output 
 ./output
 ```
+
+- swapping.c
+- if_condition.c
+- if_else_condition.c
+- nested_if_statement.c
+- switch_case_statements.c
